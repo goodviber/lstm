@@ -1,0 +1,22 @@
+{
+  "lstm": {
+    "accuracy": 0.83904,
+    "precision": 0.8296515245799627,
+    "recall": 0.85328,
+    "f1": 0.8412998895724878,
+    "roc_auc": 0.9136590175999999,
+    "test_loss": 0.38335877656936646
+  },
+  "baseline": {
+    "accuracy": 0.87736,
+    "precision": 0.8744245118272742,
+    "recall": 0.88128,
+    "f1": 0.8778388716232369,
+    "roc_auc": 0.9490155327999998
+  },
+  "metadata": {
+    "timestamp": "2026-02-03T00:45:16.028054",
+    "random_state": 42,
+    "dataset": "IMDB Movie Reviews"
+  }
+}
